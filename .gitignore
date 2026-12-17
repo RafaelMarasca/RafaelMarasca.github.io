@@ -4,3 +4,6 @@ __pycache__/
 *.zip
 rascunhos-ilustracoes/
 caminho-teste.html
+cookies-teste.html
+# Originais grandes das ilustrações; o site usa as versões .webp
+assets/ilustracoes/cookies/*.jpeg

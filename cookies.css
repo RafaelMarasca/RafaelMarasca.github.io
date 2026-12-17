@@ -1,0 +1,33 @@
+/* Tirinha "Receita de nós dois" — página própria (cookies.html).
+   Os desenhos são imagens em assets/ilustracoes/cookies, geradas no mesmo
+   estilo das ilustrações do site (prompts em assets/ilustracoes/prompts.txt). */
+.cookie-section{padding-block:56px 70px;border-bottom:1px solid var(--line)}
+.cookie-intro{max-width:620px;margin-bottom:46px}
+.cookie-title{font-weight:400;font-size:clamp(56px,6vw,74px);line-height:1.02;letter-spacing:-3px;margin:0}
+.cookie-title em{font-weight:400;color:var(--gold)}
+
+.cookie-strip{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px 26px}
+.cookie-panel{height:100%;margin:0;padding:9px 9px 0;border:1px solid #e8d8a947;background:#141d27;box-shadow:0 12px 28px #0003}
+.cookie-strip li:nth-child(odd) .cookie-panel{transform:rotate(-.6deg)}
+.cookie-strip li:nth-child(even) .cookie-panel{transform:rotate(.5deg)}
+.cookie-panel img{display:block;width:100%;height:auto;aspect-ratio:1;background:#18254a}
+.cookie-panel figcaption{padding:16px 8px 20px}
+.cookie-step{display:flex;gap:10px;margin:0 0 10px;font:11px/1.6 var(--mono);letter-spacing:1.1px;text-transform:uppercase;color:var(--sage)}
+.cookie-step b{font-weight:400;color:var(--gold)}
+.cookie-verse{margin:0;font:16px/1.7 var(--serif);color:var(--paper)}
+/* Cada verso numa linha; se não couber, a sobra entra recuada. */
+.cookie-verse span{display:block;padding-left:1em;text-indent:-1em}
+
+.cookie-yield{margin:44px auto 0;text-align:center;font-size:14px;transform:rotate(-2deg)}
+
+@media(max-width:980px){.cookie-strip{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 22px}}
+@media(max-width:620px){
+  .cookie-section{padding-block:22px 44px}
+  .cookie-intro{margin-bottom:28px}
+  .cookie-intro>.eyebrow{margin-bottom:12px}
+  .cookie-title{font-size:46px;letter-spacing:-2px}
+  .cookie-strip{grid-template-columns:1fr;gap:24px;max-width:420px;margin-inline:auto}
+  .cookie-panel figcaption{padding:16px 6px 20px}
+  .cookie-verse{font-size:17px}
+  .cookie-yield{margin-top:34px;font-size:13px}
+}
